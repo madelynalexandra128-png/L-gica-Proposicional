@@ -9,8 +9,7 @@ El jugador debe responder correctamente preguntas relacionadas con lógica para 
 ---
 
 ## link para jugarlo 
-
-
+https://madelynalexandra128-png.github.io/L-gica-Proposicional/
 ---
 
 ## Características
